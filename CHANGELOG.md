@@ -1,3 +1,8 @@
+# [8.0.0-internal.3] / Unreleased
+
+### Security
+* Require rubyzip 3.4 or later, which fixes a path traversal vulnerability (GHSA-47m2-wp7j-p9vc, CVE-2026-85396).
+
 # [8.0.0-internal.2] / Unreleased
 
 ### Fixed
