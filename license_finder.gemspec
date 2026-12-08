@@ -52,7 +52,7 @@ Gem::Specification.new do |s|
   s.add_dependency 'with_env', '1.1.0'
   s.add_dependency 'xml-simple', '~> 1.1.9'
 
-  s.add_development_dependency 'addressable', '2.8.6'
+  s.add_development_dependency 'addressable', '~> 2.9', '>= 2.9.1'
   s.add_development_dependency 'capybara', '~> 3.39.2'
   s.add_development_dependency 'cocoapods', '>= 1.0.0' if RUBY_PLATFORM.match?(/darwin/)
   s.add_development_dependency 'e2mmap', '~> 0.1.0'
@@ -74,7 +74,7 @@ Gem::Specification.new do |s|
   s.add_development_dependency 'webmock', '~> 3.14'
 
   s.add_development_dependency 'nokogiri', '~>1.10'
-  s.add_development_dependency 'rack', '~> 3.0.0'
+  s.add_development_dependency 'rack', '~> 3.1', '>= 3.1.23'
   s.add_development_dependency 'rack-test', '> 0.7', '~> 2.1.0'
 
   s.files         = `git ls-files`.split("\n").reject { |f| f.start_with?('spec', 'features') }
